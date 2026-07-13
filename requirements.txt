@@ -1,7 +1,11 @@
-Django==4.2.0
-opencv-python==4.8.0.74
-numpy==1.24.3
+Django==4.2.7
+opencv-python==4.9.0.80
+numpy==1.26.4
 openpyxl==3.1.2
-qreader==3.2
-zxing-cpp==2.1.0
-Werkzeug==2.3.0
+qreader==3.3
+zxing-cpp==2.2.1
+Werkzeug==3.0.1
+setuptools==70.0.0
+wheel==0.43.0
+gunicorn==21.2.0
+python-decouple==3.8
