@@ -2,7 +2,7 @@ Django==4.2.7
 opencv-python==4.9.0.80
 numpy==1.26.4
 openpyxl==3.1.2
-qreader==3.3
+qreader==3.16
 zxing-cpp==2.2.1
 Werkzeug==3.0.1
 setuptools==70.0.0
